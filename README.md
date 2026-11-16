@@ -7,7 +7,6 @@
   <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" />
   <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
@@ -33,7 +32,7 @@ Beyond coding, I'm a **goalkeeper** who loves **swimming**, occasional **gaming*
 | **Category**              | **Technologies** |
 |---------------------------|------------------|
 | **Backend Frameworks**    | Django, Flask, Fast API |
-| **Languages**             | Python, C++, JavaScript, HTML/CSS |
+| **Languages**             | Python, JavaScript, HTML/CSS |
 | **Database**              | SQL Server, PostgreSQL,  mySQL|
 | **DevOps & Tools**        | Docker, Git |
 | **AI / ML**               | Machine Learning (familiar) |

@@ -73,7 +73,7 @@ Outside software development, I enjoy goalkeeping, swimming, gaming, and spendin
   <a href="https://www.instagram.com/amir.h_darvishi">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="mailto:amirhhdr13832@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amirhhdr13832@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>

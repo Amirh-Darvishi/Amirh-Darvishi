@@ -11,12 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-20232A?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,docker,postgres&theme=dark" alt="Python, Django, FastAPI, Flask, Docker, PostgreSQL" />
 </p>
 
 ---
@@ -70,15 +65,17 @@ Outside software development, I enjoy goalkeeping, swimming, gaming, and spendin
 
 ## Let's Connect
 
-<p>
-  <a href="https://www.linkedin.com/in/amirhossein-darvishi-86605241b">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/amirhossein-darvishi-86605241b" title="LinkedIn">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" height="34" alt="LinkedIn" />
   </a>
-  <a href="https://www.instagram.com/amir.h_darvishi">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/amir.h_darvishi" title="Instagram">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="34" height="34" alt="Instagram" />
   </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amirhhdr13832@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amirhhdr13832@gmail.com" title="Email">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="34" height="34" alt="Email" />
   </a>
 </p>
 

@@ -3,7 +3,7 @@
 <h3 align="center">Software Engineer | Python & Backend Engineering | AI-Augmented Development</h3>
 
 <p align="center">
-  I design, build, test, and improve software — with a strong foundation in Python and backend development.
+  I build reliable software, design practical solutions, and use AI thoughtfully to make development more effective.
 </p>
 
 <p align="center">
@@ -19,52 +19,41 @@
 
 ## About Me
 
-I'm a **Python-focused Software Engineer** with a backend-first background and experience building web applications and APIs.
+I'm a **Python-focused Software Engineer** with a strong background in backend development and building web applications.
 
-I work across the software development process: understanding requirements, making architectural decisions, implementing features, writing tests, and reviewing the quality of the final result. I can build complete server-rendered web applications with Django templates, develop APIs, and work with frontend fundamentals such as HTML, CSS, and JavaScript.
+I enjoy understanding problems, designing software architecture, and taking ideas through implementation and testing. My experience includes building complete web applications with server-rendered templates, developing APIs, and using Python to create practical software solutions.
 
-I also use AI-assisted development tools to speed up implementation and explore solutions while keeping engineering judgment, code review, testing, and maintainability central to my workflow.
+I also work with frontend fundamentals — HTML, CSS, and JavaScript — and use AI-assisted tools to accelerate development. I see AI as an engineering tool: I remain focused on understanding the code, reviewing its quality, and validating the final result.
 
-- 🧩 **Engineering:** Software design, architecture, implementation, debugging, and testing
-- 🐍 **Core ecosystem:** Python and web development
-- 🌐 **Backend:** Django, FastAPI, Flask, and API development
-- 🎨 **Frontend:** HTML, CSS, JavaScript, and Django Templates
-- 🤖 **Workflow:** AI-assisted development with a focus on understanding and validating generated code
-- 🎯 **Goal:** Build reliable, maintainable software that solves practical problems
+- 🐍 **Core focus:** Python and software development
+- ⚙️ **Backend:** Web applications, APIs, and backend frameworks
+- 🧱 **Engineering:** Software design, architecture, testing, and debugging
+- 🌐 **Frontend:** HTML, CSS, JavaScript, and server-rendered templates
+- 🤖 **Workflow:** AI-assisted development, code review, and validation
 
 ---
 
 ## Technical Skills
 
-| Area | Technologies |
+| Area | Technologies & Practices |
 |---|---|
 | **Languages** | Python, JavaScript, HTML, CSS |
 | **Backend Frameworks** | Django, FastAPI, Flask |
-| **Web Development** | Server-rendered applications, Django Templates, REST APIs |
+| **Web Development** | Server-rendered applications, templates, REST APIs |
 | **Databases** | PostgreSQL, MySQL, Microsoft SQL Server |
-| **Infrastructure & Tools** | Docker, Git |
-| **Engineering Practices** | Software architecture, clean code, testing, debugging, code review |
-| **Development Workflow** | AI-assisted software development |
+| **Tools** | Docker, Git |
+| **Engineering Practices** | Software architecture, clean code, testing, debugging |
+| **Development Approach** | AI-assisted development and thoughtful code review |
 
 ---
 
-## Featured Project
+## My Engineering Approach
 
-### [MyShop](https://github.com/Amirh-Darvishi/MyShop)
-
-A Django-based e-commerce platform currently under active development.
-
-**Project stack:** Python, Django, PostgreSQL, Redis, Celery, Docker, Nginx, and Gunicorn.
-
----
-
-## How I Work
-
-- **Think before implementation:** understand the problem and choose an appropriate design.
-- **Build for maintainability:** value clear structure, readable code, and practical architecture.
-- **Test and validate:** treat testing and code review as part of development, not as an afterthought.
-- **Use AI thoughtfully:** leverage AI to improve speed while reviewing, understanding, and validating the output.
-- **Keep learning:** continuously improve my engineering skills and explore useful technologies.
+- **Understand the problem:** choose solutions based on requirements, not trends.
+- **Design before building:** value clear architecture and maintainable code.
+- **Test and validate:** make quality part of the development process.
+- **Use AI responsibly:** improve development speed without giving up technical judgment.
+- **Keep improving:** learn continuously and adapt to new tools and technologies.
 
 ---
 

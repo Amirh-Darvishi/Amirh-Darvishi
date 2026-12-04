@@ -3,7 +3,7 @@
 <h3 align="center">Software Engineer | Python & Backend Engineering | AI-Augmented Development</h3>
 
 <p align="center">
-  I build reliable software, design practical solutions, and use AI thoughtfully to make development more effective.
+  I build Python-based web applications and backend services, design practical APIs, and use AI thoughtfully to support efficient, maintainable development.
 </p>
 
 <p align="center">
@@ -19,16 +19,16 @@
 
 ## About Me
 
-I'm a **Python-focused Software Engineer** with a strong background in backend development and building web applications.
+I'm a **Python-focused Software Engineer** with a strong focus on backend development and web application engineering.
 
-I enjoy understanding problems, designing software architecture, and taking ideas through implementation and testing. My experience includes building complete web applications with server-rendered templates, developing APIs, and using Python to create practical software solutions.
+I work on building complete web applications with server-rendered templates, developing APIs, and turning requirements into practical software. I enjoy understanding problems, making thoughtful architectural decisions, and carrying solutions through implementation, testing, and debugging.
 
-I also work with frontend fundamentals — HTML, CSS, and JavaScript — and use AI-assisted tools to accelerate development. I see AI as an engineering tool: I remain focused on understanding the code, reviewing its quality, and validating the final result.
+My primary development focus is Python and Django. I also have experience with other backend frameworks and work with frontend fundamentals — HTML, CSS, and JavaScript — when building web applications. I use AI-assisted tools to accelerate development, while staying responsible for understanding the code, reviewing its quality, and validating the final result.
 
-- 🐍 **Core focus:** Python and software development
+- 🐍 **Primary focus:** Python and Django
 - ⚙️ **Backend:** Web applications, APIs, and backend frameworks
 - 🧱 **Engineering:** Software design, architecture, testing, and debugging
-- 🌐 **Frontend:** HTML, CSS, JavaScript, and server-rendered templates
+- 🌐 **Web fundamentals:** HTML, CSS, JavaScript, and server-rendered templates
 - 🤖 **Workflow:** AI-assisted development, code review, and validation
 
 ---
@@ -37,8 +37,9 @@ I also work with frontend fundamentals — HTML, CSS, and JavaScript — and use
 
 | Area | Technologies & Practices |
 |---|---|
-| **Languages** | Python, JavaScript, HTML, CSS |
-| **Backend Frameworks** | Django, FastAPI, Flask |
+| **Programming Languages** | Python, JavaScript |
+| **Web Fundamentals** | HTML, CSS |
+| **Backend Frameworks** | Django (primary), FastAPI, Flask |
 | **Web Development** | Server-rendered applications, templates, REST APIs |
 | **Databases** | PostgreSQL, MySQL, Microsoft SQL Server |
 | **Tools** | Docker, Git |

@@ -46,7 +46,6 @@ Beyond coding, I'm a **goalkeeper** who loves **swimming**, occasional **gaming*
 | ⏳ **Learning Path** | Docker Deep-Dive · Machine Learning Deployment · Advanced SQL |
 | ⚡ **My Philosophy** | *"Consistency over Intensity – every commit counts"* |
 | 📈 **Daily Discipline** | Clean code · Meeting deadlines · Never stop learning |
-| 🧠 **Beyond Code** | Goalkeeper · Swimmer · Nature Explorer · Strategic Gamer |
 
 ---
 

@@ -67,15 +67,15 @@ Outside software development, I enjoy goalkeeping, swimming, gaming, and spendin
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amirhossein-darvishi-86605241b" title="LinkedIn">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
   &nbsp;
   <a href="https://www.instagram.com/amir.h_darvishi" title="Instagram">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Follow on Instagram" />
   </a>
   &nbsp;
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amirhhdr13832@gmail.com" title="Email">
-    <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
+    <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Send an email" />
   </a>
 </p>
 
